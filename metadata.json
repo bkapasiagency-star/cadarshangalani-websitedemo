@@ -1,0 +1,8 @@
+{
+  "name": "CA Darshan Galani & Co.",
+  "description": "Official professional website of CA Darshan Galani & Co., Chartered Accountants. Specializing in Taxation, Business Registrations, Compliance, and Financial Advisory services in Surat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

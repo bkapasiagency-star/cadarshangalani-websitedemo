@@ -1,0 +1,1307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CA Darshan Galani | Darshan Galani &amp; Co. — Chartered Accountants, Surat</title>
+<meta name="description" content="Darshan Galani & Co., Surat — Chartered Accountant CA Darshan Galani offering Income Tax, GST, Business Registration, FSSAI, Audit, Loans & Financial Advisory since 2011.">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+/* ============================================================
+   DESIGN TOKENS — "The Ledger" system
+   Derived from the CA INDIA tricolour mark: deep institutional
+   blue, saffron and leaf-green ink accents, on cool ledger paper.
+   ============================================================ */
+:root{
+  --ink:        #122A4E;   /* primary text, deep navy ink */
+  --ink-soft:   #45597A;   /* secondary text */
+  --blue:       #0F4C9C;   /* brand blue, from logo */
+  --blue-deep:  #0A356E;
+  --saffron:    #E26A1B;   /* brand orange, muted from logo */
+  --green:      #1C7A3E;   /* brand green, muted from logo */
+  --paper:      #F5F7FA;   /* cool ledger paper background */
+  --paper-deep: #EDF0F5;
+  --rule:       #CBD5E2;   /* ruled line colour */
+  --rule-soft:  #DDE4ED;
+  --white:      #FFFFFF;
+  --shadow:     0 10px 30px -12px rgba(18,42,78,0.18);
+
+  --serif: 'Fraunces', serif;
+  --sans:  'Inter', sans-serif;
+  --mono:  'IBM Plex Mono', monospace;
+}
+
+*{ margin:0; padding:0; box-sizing:border-box; }
+html{ scroll-behavior:smooth; }
+body{
+  font-family:var(--sans);
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+img{ max-width:100%; display:block; }
+a{ color:inherit; text-decoration:none; }
+ul{ list-style:none; }
+button{ font-family:inherit; cursor:pointer; border:none; background:none; }
+.container{
+  width:100%;
+  max-width:1180px;
+  margin:0 auto;
+  padding:0 28px;
+}
+section{ position:relative; }
+:focus-visible{ outline:2px solid var(--saffron); outline-offset:3px; }
+
+/* Ledger ruled-paper texture, used as section background */
+.ruled{
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0,
+    transparent 37px,
+    var(--rule-soft) 37px,
+    var(--rule-soft) 38px
+  );
+}
+
+.eyebrow{
+  font-family:var(--mono);
+  font-size:12.5px;
+  letter-spacing:0.14em;
+  text-transform:uppercase;
+  color:var(--saffron);
+  font-weight:600;
+  display:flex;
+  align-items:center;
+  gap:10px;
+  margin-bottom:14px;
+}
+.eyebrow::before{
+  content:"";
+  width:22px;
+  height:1px;
+  background:var(--saffron);
+  display:inline-block;
+}
+
+h1,h2,h3,h4{
+  font-family:var(--serif);
+  color:var(--ink);
+  font-weight:600;
+  line-height:1.12;
+  letter-spacing:-0.01em;
+}
+h2{ font-size:clamp(30px,4vw,44px); }
+h3{ font-size:22px; }
+p{ color:var(--ink-soft); }
+
+.italic{ font-style:italic; font-weight:500; color:var(--blue); }
+
+.btn{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  font-family:var(--mono);
+  font-size:13.5px;
+  letter-spacing:0.04em;
+  font-weight:600;
+  padding:14px 26px;
+  border-radius:3px;
+  transition:transform .25s ease, box-shadow .25s ease, background .25s ease;
+}
+.btn-primary{
+  background:var(--blue);
+  color:var(--white);
+  box-shadow:var(--shadow);
+}
+.btn-primary:hover{ background:var(--blue-deep); transform:translateY(-2px); }
+.btn-outline{
+  border:1.5px solid var(--ink);
+  color:var(--ink);
+}
+.btn-outline:hover{ background:var(--ink); color:var(--white); transform:translateY(-2px); }
+.btn-line{
+  color:var(--blue);
+  border-bottom:1.5px solid var(--blue);
+  padding:4px 0;
+  border-radius:0;
+}
+.btn-line:hover{ color:var(--saffron); border-color:var(--saffron); }
+
+section .container{ padding-top:96px; padding-bottom:96px; }
+@media (max-width:720px){
+  section .container{ padding-top:64px; padding-bottom:64px; }
+}
+
+/* ============================================================
+   HEADER
+   ============================================================ */
+#site-header{
+  position:fixed;
+  top:0; left:0; right:0;
+  z-index:500;
+  background:rgba(245,247,250,0.88);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--rule);
+  transition:padding .3s ease, box-shadow .3s ease;
+}
+#site-header.scrolled{ box-shadow:0 2px 18px rgba(18,42,78,0.08); }
+.header-inner{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:24px;
+  padding-top:16px;
+  padding-bottom:16px;
+  transition:padding .3s ease;
+}
+#site-header.scrolled .header-inner{ padding-top:11px; padding-bottom:11px; }
+
+.brand{ display:flex; align-items:center; gap:12px; flex-shrink:0; }
+.brand-mark{ width:42px; height:auto; }
+.brand-text{ display:flex; flex-direction:column; line-height:1.25; }
+.brand-text strong{ font-family:var(--serif); font-size:16.5px; font-weight:600; color:var(--ink); white-space:nowrap; }
+.brand-text small{ font-family:var(--mono); font-size:10.5px; letter-spacing:0.08em; text-transform:uppercase; color:var(--blue); }
+
+.primary-nav{ display:flex; align-items:center; gap:34px; }
+.nav-link{
+  font-family:var(--mono);
+  font-size:13px;
+  letter-spacing:0.03em;
+  color:var(--ink-soft);
+  position:relative;
+  padding:6px 0;
+  transition:color .2s ease;
+}
+.nav-link::after{
+  content:"";
+  position:absolute; left:0; bottom:0;
+  width:0%; height:1.5px;
+  background:var(--saffron);
+  transition:width .25s ease;
+}
+.nav-link:hover, .nav-link.active{ color:var(--ink); }
+.nav-link:hover::after, .nav-link.active::after{ width:100%; }
+
+.header-actions{ display:flex; align-items:center; gap:22px; flex-shrink:0; }
+.header-phone{ display:flex; flex-direction:column; line-height:1.3; text-align:right; }
+.phone-label{ font-family:var(--mono); font-size:10px; letter-spacing:0.08em; text-transform:uppercase; color:var(--ink-soft); }
+.phone-number{ font-family:var(--mono); font-size:13.5px; font-weight:600; color:var(--ink); }
+.header-cta{ padding:11px 20px; font-size:12.5px; }
+
+.menu-toggle{
+  display:none;
+  flex-direction:column;
+  justify-content:center;
+  gap:5px;
+  width:34px; height:34px;
+}
+.menu-toggle span{ display:block; width:100%; height:2px; background:var(--ink); transition:transform .25s ease, opacity .25s ease; }
+
+@media (max-width:980px){
+  .header-phone{ display:none; }
+}
+@media (max-width:860px){
+  .primary-nav{
+    position:fixed;
+    top:0; right:0;
+    height:100vh;
+    width:min(78vw, 320px);
+    background:var(--white);
+    flex-direction:column;
+    align-items:flex-start;
+    justify-content:center;
+    gap:30px;
+    padding:0 44px;
+    transform:translateX(100%);
+    transition:transform .35s ease;
+    box-shadow:-12px 0 30px rgba(18,42,78,0.12);
+  }
+  .primary-nav.open{ transform:translateX(0); }
+  .primary-nav .nav-link{ font-size:18px; }
+  .header-cta{ display:none; }
+  .menu-toggle{ display:flex; }
+  .menu-toggle.open span:nth-child(1){ transform:translateY(7px) rotate(45deg); }
+  .menu-toggle.open span:nth-child(2){ opacity:0; }
+  .menu-toggle.open span:nth-child(3){ transform:translateY(-7px) rotate(-45deg); }
+}
+@media (max-width:480px){
+  .brand-text small{ display:none; }
+}
+
+/* ============================================================
+   HERO
+   ============================================================ */
+.hero{
+  padding-top:120px;
+  background:var(--paper);
+  overflow:hidden;
+}
+.hero-inner{
+  display:grid;
+  grid-template-columns:1.15fr 0.85fr;
+  gap:60px;
+  align-items:center;
+  padding-top:48px;
+  padding-bottom:72px;
+}
+.hero-headline{
+  font-size:clamp(32px,8.6vw,60px);
+  margin-bottom:24px;
+  word-wrap:break-word;
+}
+.hero-sub{
+  font-size:16.5px;
+  max-width:480px;
+  margin-bottom:34px;
+}
+.hero-actions{ display:flex; gap:16px; flex-wrap:wrap; }
+
+.hero-figure{ position:relative; display:flex; flex-direction:column; align-items:center; }
+.hero-photo-frame{
+  position:relative;
+  width:100%;
+  max-width:340px;
+  border:1px solid var(--rule);
+  background:var(--white);
+  padding:14px;
+  box-shadow:var(--shadow);
+}
+.hero-photo{
+  width:100%;
+  aspect-ratio:3/4;
+  object-fit:cover;
+  filter:saturate(0.96) contrast(1.02);
+}
+.seal{
+  position:absolute;
+  width:100px;
+  bottom:-20px;
+  right:-26px;
+  transform:rotate(-12deg);
+  opacity:0.96;
+}
+.caption-tab{
+  margin-top:18px;
+  text-align:center;
+}
+.caption-name{
+  display:block;
+  font-family:var(--serif);
+  font-weight:600;
+  font-size:15px;
+  color:var(--ink);
+}
+.caption-role{
+  display:block;
+  font-family:var(--mono);
+  font-size:11px;
+  letter-spacing:0.05em;
+  color:var(--ink-soft);
+  margin-top:3px;
+}
+
+/* trust stamp strip */
+.trust-strip{
+  border-top:1px solid var(--rule);
+  background:var(--paper-deep);
+}
+.trust-strip-inner{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding-top:30px;
+  padding-bottom:30px;
+  gap:10px;
+  flex-wrap:wrap;
+}
+.stamp{ flex:1; display:flex; justify-content:center; min-width:110px; }
+.stamp-svg{ width:108px; height:108px; }
+
+@media (max-width:980px){
+  .hero-inner{ grid-template-columns:1fr; gap:48px; text-align:left; }
+  .hero-figure{ order:-1; max-width:280px; margin:0 auto; }
+  .hero-sub{ max-width:none; }
+}
+@media (max-width:600px){
+  .stamp-svg{ width:78px; height:78px; }
+  .trust-strip-inner{ justify-content:space-around; }
+}
+
+/* ============================================================
+   ABOUT
+   ============================================================ */
+.about-inner{
+  display:grid;
+  grid-template-columns:0.62fr 1.38fr;
+  gap:64px;
+  align-items:start;
+}
+.about-card{
+  background:var(--white);
+  border:1px solid var(--rule);
+  box-shadow:var(--shadow);
+  padding:26px;
+  position:sticky;
+  top:110px;
+}
+.about-card-photo{
+  width:100%;
+  aspect-ratio:1/1;
+  overflow:hidden;
+  margin-bottom:18px;
+  border:1px solid var(--rule-soft);
+}
+.about-card-photo img{ width:100%; height:100%; object-fit:cover; object-position:top center; }
+.about-card-row{
+  display:flex;
+  justify-content:space-between;
+  gap:12px;
+  padding:11px 0;
+  border-bottom:1px dashed var(--rule);
+}
+.about-card-row.last{ border-bottom:none; }
+.field-label{
+  font-family:var(--mono);
+  font-size:10.5px;
+  letter-spacing:0.04em;
+  text-transform:uppercase;
+  color:var(--ink-soft);
+}
+.field-value{
+  font-family:var(--mono);
+  font-size:12.5px;
+  font-weight:600;
+  color:var(--ink);
+  text-align:right;
+}
+
+.about-copy h2{ margin-bottom:20px; max-width:540px; }
+.lede{ font-size:17px; color:var(--ink); margin-bottom:18px; }
+.about-copy p{ margin-bottom:16px; max-width:640px; }
+.about-tags{ display:flex; flex-wrap:wrap; gap:10px; margin-top:8px; }
+.tag{
+  font-family:var(--mono);
+  font-size:11.5px;
+  letter-spacing:0.02em;
+  color:var(--blue);
+  border:1px solid var(--blue);
+  border-radius:2px;
+  padding:7px 13px;
+}
+
+/* process band */
+.process-band{ background:var(--paper-deep); border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); }
+.process-title{ max-width:520px; margin-bottom:44px; }
+.process-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:40px;
+}
+.process-step{ border-left:2px solid var(--rule); padding-left:24px; }
+.process-no{
+  display:block;
+  font-family:var(--mono);
+  font-size:13px;
+  color:var(--saffron);
+  font-weight:600;
+  margin-bottom:10px;
+}
+.process-step h4{ font-family:var(--serif); font-size:19px; margin-bottom:8px; }
+.process-step p{ font-size:14.5px; }
+
+@media (max-width:900px){
+  .about-inner{ grid-template-columns:1fr; gap:40px; }
+  .about-card{ position:static; max-width:340px; }
+  .process-grid{ grid-template-columns:1fr; gap:30px; }
+}
+
+/* ============================================================
+   SERVICES — the ledger register
+   ============================================================ */
+.services-section{ background:var(--paper); }
+.services-head{ padding-bottom:0 !important; text-align:left; }
+.services-head h2{ margin-bottom:18px; max-width:560px; }
+.services-intro{ max-width:560px; font-size:16px; }
+
+.ledger-register{ padding-top:48px !important; padding-bottom:0 !important; }
+
+.ledger-entry{
+  border-top:1px solid var(--rule);
+  padding:0;
+}
+.ledger-entry:last-child{ border-bottom:1px solid var(--rule); }
+
+.ledger-entry summary{
+  display:grid;
+  grid-template-columns:64px 1fr 28px;
+  align-items:start;
+  gap:20px;
+  padding:28px 4px;
+  cursor:pointer;
+  list-style:none;
+}
+.ledger-entry summary::-webkit-details-marker{ display:none; }
+.ledger-entry summary::marker{ content:""; }
+
+.entry-no{
+  font-family:var(--mono);
+  font-size:20px;
+  font-weight:600;
+  color:var(--saffron);
+  padding-top:2px;
+}
+.entry-head{ display:flex; flex-direction:column; gap:6px; }
+.entry-title{ font-family:var(--serif); font-weight:600; font-size:21px; color:var(--ink); }
+.entry-brief{ font-size:14.5px; color:var(--ink-soft); max-width:620px; }
+
+.entry-chevron{
+  width:14px; height:14px;
+  margin-top:8px;
+  position:relative;
+  flex-shrink:0;
+  justify-self:end;
+}
+.entry-chevron::before, .entry-chevron::after{
+  content:"";
+  position:absolute;
+  width:8px; height:1.5px;
+  background:var(--ink);
+  top:50%;
+  transition:transform .3s ease;
+}
+.entry-chevron::before{ right:50%; transform:rotate(45deg); transform-origin:right center; }
+.entry-chevron::after{ left:50%; transform:rotate(-45deg); transform-origin:left center; }
+.ledger-entry[open] .entry-chevron::before{ transform:rotate(-45deg); }
+.ledger-entry[open] .entry-chevron::after{ transform:rotate(45deg); }
+
+.entry-body{
+  padding:0 4px 36px 84px;
+  animation:reveal .3s ease;
+}
+@keyframes reveal{ from{ opacity:0; transform:translateY(-6px); } to{ opacity:1; transform:translateY(0); } }
+
+.sub-grid{
+  display:grid;
+  grid-template-columns:repeat(2, 1fr);
+  gap:22px 36px;
+  border-top:1px dashed var(--rule);
+  padding-top:26px;
+}
+.sub-item h4{
+  font-family:var(--sans);
+  font-weight:600;
+  font-size:14.5px;
+  color:var(--blue);
+  margin-bottom:5px;
+}
+.sub-item p{ font-size:13.5px; line-height:1.55; }
+
+.services-cta{
+  margin-top:20px;
+  border-top:1px solid var(--rule);
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:24px;
+  flex-wrap:wrap;
+  padding-top:40px !important;
+}
+.services-cta p{ font-family:var(--serif); font-style:italic; font-size:18px; color:var(--ink); }
+
+@media (max-width:720px){
+  .ledger-entry summary{ grid-template-columns:40px 1fr 22px; gap:14px; padding:22px 2px; }
+  .entry-no{ font-size:16px; }
+  .entry-title{ font-size:18px; }
+  .entry-body{ padding-left:56px; padding-right:2px; }
+  .sub-grid{ grid-template-columns:1fr; }
+  .services-cta{ flex-direction:column; align-items:flex-start; }
+}
+
+/* ============================================================
+   CONTACT
+   ============================================================ */
+.contact-section{ background:var(--paper-deep); border-top:1px solid var(--rule); }
+.contact-inner{
+  display:grid;
+  grid-template-columns:0.85fr 1.15fr;
+  gap:60px;
+}
+.contact-lede{ font-size:16px; max-width:420px; margin-bottom:30px; }
+
+.info-list{ margin-bottom:30px; }
+.info-list li{
+  display:flex;
+  flex-direction:column;
+  gap:3px;
+  padding:14px 0;
+  border-bottom:1px dashed var(--rule);
+}
+.info-label{
+  font-family:var(--mono);
+  font-size:10.5px;
+  letter-spacing:0.06em;
+  text-transform:uppercase;
+  color:var(--saffron);
+}
+.info-value{ font-size:15px; color:var(--ink); }
+.info-value a:hover{ color:var(--blue); }
+
+.whatsapp-btn{ margin-bottom:30px; }
+.map-frame{ border:1px solid var(--rule); filter:saturate(0.85); }
+
+.contact-form-card{
+  background:var(--white);
+  border:1px solid var(--rule);
+  box-shadow:var(--shadow);
+  padding:38px;
+}
+.form-tag{
+  font-family:var(--mono);
+  font-size:12px;
+  color:var(--ink-soft);
+  letter-spacing:0.03em;
+  margin-bottom:22px;
+}
+.form-row{ margin-bottom:20px; }
+.form-row.two-col{ display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+.form-row label{
+  display:block;
+  font-family:var(--mono);
+  font-size:11.5px;
+  letter-spacing:0.03em;
+  text-transform:uppercase;
+  color:var(--ink-soft);
+  margin-bottom:8px;
+}
+.form-row label span{ color:var(--saffron); margin-left:3px; }
+.form-row input, .form-row select, .form-row textarea{
+  width:100%;
+  font-family:var(--sans);
+  font-size:14.5px;
+  color:var(--ink);
+  padding:11px 2px;
+  border:none;
+  border-bottom:1.5px solid var(--rule);
+  background:transparent;
+  transition:border-color .2s ease;
+  resize:vertical;
+}
+.form-row select{ appearance:none; cursor:pointer; }
+.form-row input:focus, .form-row select:focus, .form-row textarea:focus{
+  border-bottom-color:var(--blue);
+}
+.form-submit{ width:100%; justify-content:center; margin-top:6px; }
+.form-note{ font-size:12px; color:var(--ink-soft); margin-top:12px; line-height:1.5; }
+.form-success{
+  display:none;
+  margin-top:18px;
+  padding:14px 16px;
+  background:#EFF6EE;
+  border:1px solid var(--green);
+  border-radius:2px;
+  font-size:13.5px;
+  color:var(--green);
+}
+.form-success.show{ display:block; }
+
+@media (max-width:900px){
+  .contact-inner{ grid-template-columns:1fr; gap:44px; }
+  .contact-form-card{ padding:28px; }
+  .form-row.two-col{ grid-template-columns:1fr; gap:20px; }
+}
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+.site-footer{ background:var(--ink); color:#C9D3E0; padding-top:64px; }
+.footer-inner{
+  display:grid;
+  grid-template-columns:1.4fr 1fr 1fr 1.2fr;
+  gap:40px;
+  padding-bottom:48px;
+  border-bottom:1px solid rgba(255,255,255,0.12);
+}
+.footer-brand{ display:flex; gap:14px; align-items:flex-start; }
+.footer-mark{ width:38px; filter:brightness(0) invert(1) opacity(0.92); margin-top:2px; }
+.footer-brand strong{ font-family:var(--serif); font-size:17px; color:#fff; display:block; margin-bottom:6px; }
+.footer-brand p{ font-size:13px; color:#9FB0C8; }
+.footer-col h5{
+  font-family:var(--mono);
+  font-size:11px;
+  letter-spacing:0.08em;
+  text-transform:uppercase;
+  color:#7E93B3;
+  margin-bottom:16px;
+}
+.footer-col a, .footer-address{
+  display:block;
+  font-size:13.5px;
+  color:#C9D3E0;
+  margin-bottom:11px;
+  transition:color .2s ease;
+}
+.footer-col a:hover{ color:var(--saffron); }
+
+.footer-bottom{
+  display:flex;
+  justify-content:space-between;
+  gap:24px;
+  padding-top:22px;
+  padding-bottom:28px !important;
+  flex-wrap:wrap;
+}
+.footer-bottom p{ font-size:12px; color:#7E93B3; margin:0; }
+.disclaimer{ max-width:560px; text-align:right; }
+
+@media (max-width:860px){
+  .footer-inner{ grid-template-columns:1fr 1fr; }
+  .footer-brand{ grid-column:1/-1; margin-bottom:10px; }
+}
+@media (max-width:600px){
+  .footer-inner{ grid-template-columns:1fr; }
+  .footer-bottom{ flex-direction:column; }
+  .disclaimer{ text-align:left; }
+}
+
+/* floating whatsapp */
+.float-whatsapp{
+  position:fixed;
+  bottom:24px; right:24px;
+  width:54px; height:54px;
+  border-radius:50%;
+  background:#25D366;
+  color:#fff;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  box-shadow:0 8px 22px rgba(0,0,0,0.22);
+  z-index:400;
+  transition:transform .25s ease;
+}
+.float-whatsapp:hover{ transform:scale(1.08); }
+</style>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header id="site-header">
+  <div class="container header-inner">
+    <a href="#home" class="brand">
+      <img src="assets/logo.png" alt="CA India" class="brand-mark">
+      <span class="brand-text">
+        <strong>Darshan Galani &amp; Co.</strong>
+        <small>Chartered Accountants</small>
+      </span>
+    </a>
+
+    <nav class="primary-nav" id="primary-nav">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#services" class="nav-link">Services</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <a href="tel:+919998230242" class="header-phone">
+        <span class="phone-label">Call the Office</span>
+        <span class="phone-number">+91 99982 30242</span>
+      </a>
+      <a href="#contact" class="btn btn-primary header-cta">Book a Consult</a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ HERO / HOME ============ -->
+<section id="home" class="hero ruled">
+  <div class="container hero-inner">
+    <div class="hero-copy">
+      <p class="eyebrow">Chartered Accountant · Surat, Gujarat</p>
+      <h1 class="hero-headline">
+        Clear books.<br>
+        Compliant business.<br>
+        <span class="italic">Confident future.</span>
+      </h1>
+      <p class="hero-sub">
+        CA Darshan H. Galani has spent fifteen years keeping Surat's traders, manufacturers and
+        professionals on the right side of the ledger — tax filings on time, registrations done
+        right, and notices answered before they become a problem.
+      </p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn btn-primary">Book a Free Consultation</a>
+        <a href="tel:+919998230242" class="btn btn-outline">Call +91 99982 30242</a>
+      </div>
+    </div>
+
+    <div class="hero-figure">
+      <div class="hero-photo-frame">
+        <img src="assets/darshan.jpg" alt="CA Darshan H. Galani, Chartered Accountant" class="hero-photo">
+        <svg class="seal seal-corner" viewBox="0 0 120 120" aria-hidden="true">
+          <circle cx="60" cy="60" r="52" fill="none" stroke="var(--saffron)" stroke-width="2" stroke-dasharray="4 3"/>
+          <circle cx="60" cy="60" r="44" fill="none" stroke="var(--saffron)" stroke-width="1"/>
+          <text x="60" y="48" text-anchor="middle" font-family="IBM Plex Mono" font-size="9" fill="var(--saffron)" letter-spacing="1">CA · ICAI</text>
+          <text x="60" y="68" text-anchor="middle" font-family="Fraunces" font-style="italic" font-size="13" fill="var(--saffron)">Verified</text>
+          <text x="60" y="84" text-anchor="middle" font-family="IBM Plex Mono" font-size="8" fill="var(--saffron)" letter-spacing="1">B.COM · CA</text>
+        </svg>
+      </div>
+      <div class="caption-tab">
+        <span class="caption-name">CA Darshan H. Galani</span>
+        <span class="caption-role">B.Com., CA — Proprietor</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- credentials / trust strip -->
+  <div class="trust-strip">
+    <div class="container trust-strip-inner">
+      <div class="stamp">
+        <svg viewBox="0 0 130 130" class="stamp-svg">
+          <circle cx="65" cy="65" r="58" fill="none" stroke="var(--blue)" stroke-width="2" stroke-dasharray="3 4"/>
+          <circle cx="65" cy="65" r="50" fill="none" stroke="var(--blue)" stroke-width="1"/>
+          <text x="65" y="50" text-anchor="middle" font-family="IBM Plex Mono" font-size="22" font-weight="600" fill="var(--blue)">15</text>
+          <text x="65" y="68" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.5" letter-spacing="0.5" fill="var(--blue)">YEARS</text>
+          <text x="65" y="86" text-anchor="middle" font-family="Fraunces" font-style="italic" font-size="10" fill="var(--blue)">in practice</text>
+        </svg>
+      </div>
+      <div class="stamp">
+        <svg viewBox="0 0 130 130" class="stamp-svg">
+          <circle cx="65" cy="65" r="58" fill="none" stroke="var(--green)" stroke-width="2" stroke-dasharray="3 4"/>
+          <circle cx="65" cy="65" r="50" fill="none" stroke="var(--green)" stroke-width="1"/>
+          <text x="65" y="50" text-anchor="middle" font-family="IBM Plex Mono" font-size="22" font-weight="600" fill="var(--green)">1000+</text>
+          <text x="65" y="68" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.5" letter-spacing="0.5" fill="var(--green)">CLIENTS</text>
+          <text x="65" y="86" text-anchor="middle" font-family="Fraunces" font-style="italic" font-size="10" fill="var(--green)">catered to</text>
+        </svg>
+      </div>
+      <div class="stamp">
+        <svg viewBox="0 0 130 130" class="stamp-svg">
+          <circle cx="65" cy="65" r="58" fill="none" stroke="var(--saffron)" stroke-width="2" stroke-dasharray="3 4"/>
+          <circle cx="65" cy="65" r="50" fill="none" stroke="var(--saffron)" stroke-width="1"/>
+          <text x="65" y="50" text-anchor="middle" font-family="IBM Plex Mono" font-size="22" font-weight="600" fill="var(--saffron)">100%</text>
+          <text x="65" y="68" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.5" letter-spacing="0.5" fill="var(--saffron)">CLIENT</text>
+          <text x="65" y="86" text-anchor="middle" font-family="Fraunces" font-style="italic" font-size="10" fill="var(--saffron)">satisfaction</text>
+        </svg>
+      </div>
+      <div class="stamp">
+        <svg viewBox="0 0 130 130" class="stamp-svg">
+          <circle cx="65" cy="65" r="58" fill="none" stroke="var(--ink)" stroke-width="2" stroke-dasharray="3 4"/>
+          <circle cx="65" cy="65" r="50" fill="none" stroke="var(--ink)" stroke-width="1"/>
+          <text x="65" y="50" text-anchor="middle" font-family="IBM Plex Mono" font-size="22" font-weight="600" fill="var(--ink)">2011</text>
+          <text x="65" y="68" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.5" letter-spacing="0.5" fill="var(--ink)">ESTD.</text>
+          <text x="65" y="86" text-anchor="middle" font-family="Fraunces" font-style="italic" font-size="10" fill="var(--ink)">in Surat</text>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section id="about">
+  <div class="container about-inner">
+
+    <div class="about-card">
+      <div class="about-card-photo">
+        <img src="assets/darshan.jpg" alt="CA Darshan H. Galani">
+      </div>
+      <div class="about-card-row">
+        <span class="field-label">Name</span>
+        <span class="field-value">Darshan H. Galani</span>
+      </div>
+      <div class="about-card-row">
+        <span class="field-label">Qualification</span>
+        <span class="field-value">B.Com., Chartered Accountant</span>
+      </div>
+      <div class="about-card-row">
+        <span class="field-label">Firm</span>
+        <span class="field-value">Darshan Galani &amp; Co.</span>
+      </div>
+      <div class="about-card-row">
+        <span class="field-label">In Practice Since</span>
+        <span class="field-value">2011</span>
+      </div>
+      <div class="about-card-row">
+        <span class="field-label">Based In</span>
+        <span class="field-value">Surat, Gujarat</span>
+      </div>
+      <div class="about-card-row last">
+        <span class="field-label">Clients Served</span>
+        <span class="field-value">1000+</span>
+      </div>
+    </div>
+
+    <div class="about-copy">
+      <p class="eyebrow">About the Firm</p>
+      <h2>A practice built one filed return at a time.</h2>
+      <p class="lede">
+        Darshan Galani &amp; Co. is a Surat-based chartered accountancy practice run by
+        CA Darshan H. Galani — fifteen years of direct, hands-on work with proprietors,
+        partnership firms, LLPs and private companies across the city and beyond.
+      </p>
+      <p>
+        The work is rarely glamorous: a GST return that has to go in before midnight, a
+        notice that needs a careful reply, a loan file that has to be airtight before the
+        bank will even look at it. What clients keep coming back for is that none of it
+        gets dropped — deadlines are tracked, paperwork is precise, and questions get
+        answered in plain language, not jargon.
+      </p>
+      <p>
+        Over a thousand individuals and businesses have routed their compliance through
+        this office since 2011 — from first-time proprietors filing their very first ITR
+        to established manufacturers restructuring for a private limited company. Every
+        engagement is logged, tracked and closed out properly, the way a ledger should be.
+      </p>
+      <div class="about-tags">
+        <span class="tag">Income Tax &amp; GST</span>
+        <span class="tag">Business Registration</span>
+        <span class="tag">FSSAI Licensing</span>
+        <span class="tag">Loans &amp; Project Finance</span>
+        <span class="tag">Audit &amp; Compliance</span>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- How the engagement runs — a genuine sequence, numbered intentionally -->
+  <div class="process-band ruled">
+    <div class="container">
+      <p class="eyebrow">How an Engagement Runs</p>
+      <h3 class="process-title">From first call to closed file, in three steps.</h3>
+      <div class="process-grid">
+        <div class="process-step">
+          <span class="process-no">01</span>
+          <h4>Consult</h4>
+          <p>We go through your situation, documents and deadlines on a call or in person — no charge for the first conversation.</p>
+        </div>
+        <div class="process-step">
+          <span class="process-no">02</span>
+          <h4>Compile</h4>
+          <p>We gather the paperwork, prepare the filing or registration, and send it to you for a final look before anything is submitted.</p>
+        </div>
+        <div class="process-step">
+          <span class="process-no">03</span>
+          <h4>Comply</h4>
+          <p>We file, register or respond on your behalf, confirm it's accepted, and flag the next date that needs your attention.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section id="services" class="services-section">
+  <div class="container services-head">
+    <p class="eyebrow">The Register of Services</p>
+    <h2>Eight ledgers. Every entry, handled.</h2>
+    <p class="services-intro">
+      Each line below is a category we actively practise in — not a list copied from a
+      brochure. Open any entry to see exactly what falls under it, and what it costs you
+      to ignore.
+    </p>
+  </div>
+
+  <div class="container ledger-register">
+
+    <details class="ledger-entry" open>
+      <summary>
+        <span class="entry-no">01</span>
+        <span class="entry-head">
+          <span class="entry-title">Taxation Services</span>
+          <span class="entry-brief">End-to-end income tax and GST compliance, so deadlines and notices never catch you off guard.</span>
+        </span>
+        <span class="entry-chevron" aria-hidden="true"></span>
+      </summary>
+      <div class="entry-body">
+        <div class="sub-grid">
+          <div class="sub-item"><h4>Income Tax Return (ITR) Filing</h4><p>Accurate, on-time filing for individuals, professionals and businesses, with every eligible deduction claimed.</p></div>
+          <div class="sub-item"><h4>Income Tax Planning</h4><p>Legitimate structuring of income and investments to reduce your tax outflow before the year closes, not after.</p></div>
+          <div class="sub-item"><h4>GST Registration</h4><p>New GST registration handled end-to-end, including amendments and additional places of business.</p></div>
+          <div class="sub-item"><h4>GST Return Filing</h4><p>Monthly, quarterly and annual GST returns filed on schedule and reconciled against your purchase data.</p></div>
+          <div class="sub-item"><h4>TDS Registration &amp; Return Filing</h4><p>TAN registration and quarterly TDS returns prepared and filed without short deductions or mismatches.</p></div>
+          <div class="sub-item"><h4>TCS Registration &amp; Return Filing</h4><p>Registration and periodic TCS returns for businesses required to collect tax at source.</p></div>
+          <div class="sub-item"><h4>GST &amp; Income Tax Notice Handling</h4><p>Departmental notices read, answered and tracked through to closure, so they don't escalate.</p></div>
+        </div>
+      </div>
+    </details>
+
+    <details class="ledger-entry">
+      <summary>
+        <span class="entry-no">02</span>
+        <span class="entry-head">
+          <span class="entry-title">Business Registration</span>
+          <span class="entry-brief">The right legal structure, registered correctly the first time.</span>
+        </span>
+        <span class="entry-chevron" aria-hidden="true"></span>
+      </summary>
+      <div class="entry-body">
+        <div class="sub-grid">
+          <div class="sub-item"><h4>Proprietorship Registration</h4><p>The fastest way to formalise a one-person business, with the registrations it actually needs.</p></div>
+          <div class="sub-item"><h4>Partnership Firm Registration</h4><p>A properly drafted partnership deed and registration that protects every partner's stake.</p></div>
+          <div class="sub-item"><h4>LLP Registration</h4><p>Limited liability with partnership flexibility, incorporated and registered with the ROC.</p></div>
+          <div class="sub-item"><h4>Private Limited Company Registration</h4><p>Full incorporation — DIN, MOA, AOA and ROC filing — for businesses planning to raise funding or scale.</p></div>
+          <div class="sub-item"><h4>HUF Registration</h4><p>Hindu Undivided Family PAN and registration, structured for legitimate tax planning.</p></div>
+          <div class="sub-item"><h4>Trust Registration</h4><p>Charitable or private trust deed drafting and registration, including 12A/80G where applicable.</p></div>
+          <div class="sub-item"><h4>Udyam (MSME) Registration</h4><p>MSME recognition that unlocks priority lending, subsidies and government tender eligibility.</p></div>
+          <div class="sub-item"><h4>Import Export Code (IEC)</h4><p>DGFT-issued IEC for businesses that want to import or export legally.</p></div>
+          <div class="sub-item"><h4>APEDA Registration</h4><p>Registration with the Agricultural and Processed Food Products Export Development Authority for eligible exporters.</p></div>
+        </div>
+      </div>
+    </details>
+
+    <details class="ledger-entry">
+      <summary>
+        <span class="entry-no">03</span>
+        <span class="entry-head">
+          <span class="entry-title">Licenses &amp; Certifications</span>
+          <span class="entry-brief">The certificates and signatures that let you operate and protect your brand.</span>
+        </span>
+        <span class="entry-chevron" aria-hidden="true"></span>
+      </summary>
+      <div class="entry-body">
+        <div class="sub-grid">
+          <div class="sub-item"><h4>Digital Signature Certificate (DSC)</h4><p>Class 3 DSCs issued for directors, partners and proprietors who file online.</p></div>
+          <div class="sub-item"><h4>Trademark Registration</h4><p>Search, filing and prosecution support to get your brand name and logo legally protected.</p></div>
+          <div class="sub-item"><h4>ISO Certification</h4><p>Documentation and certification support for ISO 9001 and related quality standards.</p></div>
+          <div class="sub-item"><h4>PAN Card Services</h4><p>New PAN applications, corrections and reprints for individuals and entities.</p></div>
+        </div>
+      </div>
+    </details>
+
+    <details class="ledger-entry">
+      <summary>
+        <span class="entry-no">04</span>
+        <span class="entry-head">
+          <span class="entry-title">FSSAI Food License Services</span>
+          <span class="entry-brief">Every Indian food business needs an FSSAI number — we get yours issued, renewed and kept compliant.</span>
+        </span>
+        <span class="entry-chevron" aria-hidden="true"></span>
+      </summary>
+      <div class="entry-body">
+        <div class="sub-grid">
+          <div class="sub-item"><h4>New FSSAI License</h4><p>Basic registration, State or Central license, matched correctly to your turnover and business type.</p></div>
+          <div class="sub-item"><h4>FSSAI License Renewal</h4><p>Renewal filed ahead of expiry so your business never operates on a lapsed license.</p></div>
+          <div class="sub-item"><h4>FSSAI Annual Compliance</h4><p>Recordkeeping and compliance checks that keep your license in good standing through inspections.</p></div>
+          <div class="sub-item"><h4>FSSAI Annual Return</h4><p>Form D1 and other annual returns prepared and filed within the deadline.</p></div>
+        </div>
+      </div>
+    </details>
+
+    <details class="ledger-entry">
+      <summary>
+        <span class="entry-no">05</span>
+        <span class="entry-head">
+          <span class="entry-title">Accounting &amp; Compliance</span>
+          <span class="entry-brief">Books accurate enough to survive an audit, current enough to decide from.</span>
+        </span>
+        <span class="entry-chevron" aria-hidden="true"></span>
+      </summary>
+      <div class="entry-body">
+        <div class="sub-grid">
+          <div class="sub-item"><h4>Accounting &amp; Bookkeeping</h4><p>Day-to-day bookkeeping on Tally or your software of choice, reconciled every month.</p></div>
+          <div class="sub-item"><h4>Business Registration Compliance</h4><p>Ongoing ROC and statutory filings that keep an already-registered entity in good standing.</p></div>
+          <div class="sub-item"><h4>Internal Audit</h4><p>Independent review of controls and processes to catch leakage before a statutory auditor does.</p></div>
+        </div>
+      </div>
+    </details>
+
+    <details class="ledger-entry">
+      <summary>
+        <span class="entry-no">06</span>
+        <span class="entry-head">
+          <span class="entry-title">Finance &amp; Loan Assistance</span>
+          <span class="entry-brief">Loan files that bankers approve quickly, presented the way underwriters expect.</span>
+        </span>
+        <span class="entry-chevron" aria-hidden="true"></span>
+      </summary>
+      <div class="entry-body">
+        <div class="sub-grid">
+          <div class="sub-item"><h4>Home Loan</h4><p>Eligibility assessment, documentation and bank liaison for new home purchases.</p></div>
+          <div class="sub-item"><h4>Mortgage Loan</h4><p>Loan-against-property structuring and documentation for residential or commercial assets.</p></div>
+          <div class="sub-item"><h4>Working Capital Finance</h4><p>Cash credit and overdraft proposals built around your actual operating cycle.</p></div>
+          <div class="sub-item"><h4>Project Finance</h4><p>Detailed project reports and financial projections for term loans and expansion funding.</p></div>
+        </div>
+      </div>
+    </details>
+
+    <details class="ledger-entry">
+      <summary>
+        <span class="entry-no">07</span>
+        <span class="entry-head">
+          <span class="entry-title">Reports &amp; Documentation</span>
+          <span class="entry-brief">The reports banks, buyers and authorities actually ask for, in the format they expect.</span>
+        </span>
+        <span class="entry-chevron" aria-hidden="true"></span>
+      </summary>
+      <div class="entry-body">
+        <div class="sub-grid">
+          <div class="sub-item"><h4>Property Valuation Report</h4><p>Independent valuation reports for sale, loan or legal purposes.</p></div>
+          <div class="sub-item"><h4>Project Report</h4><p>Viability-backed project reports for new ventures and expansions.</p></div>
+          <div class="sub-item"><h4>CMA Data Report</h4><p>Credit Monitoring Arrangement data prepared the way your bank's credit team will read it.</p></div>
+        </div>
+      </div>
+    </details>
+
+    <details class="ledger-entry">
+      <summary>
+        <span class="entry-no">08</span>
+        <span class="entry-head">
+          <span class="entry-title">Advisory &amp; Planning</span>
+          <span class="entry-brief">Decisions about tax, investment and insurance, looked at together — not in isolation.</span>
+        </span>
+        <span class="entry-chevron" aria-hidden="true"></span>
+      </summary>
+      <div class="entry-body">
+        <div class="sub-grid">
+          <div class="sub-item"><h4>Tax Planning &amp; Advisory</h4><p>A year-round view of your tax position, not a once-a-year scramble in March.</p></div>
+          <div class="sub-item"><h4>Investment Consulting</h4><p>Practical guidance on where surplus funds should sit, based on your goals and risk appetite.</p></div>
+          <div class="sub-item"><h4>Investment Planning</h4><p>A structured plan that ties your investments to specific financial goals and timelines.</p></div>
+          <div class="sub-item"><h4>Insurance Planning</h4><p>A review of your life, health and asset cover against what your family or business would actually need.</p></div>
+        </div>
+      </div>
+    </details>
+
+  </div>
+
+  <div class="container services-cta">
+    <p>Not sure which of these applies to you? That's a perfectly normal place to start.</p>
+    <a href="#contact" class="btn btn-primary">Talk to CA Darshan Galani</a>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact" class="contact-section ruled">
+  <div class="container contact-inner">
+
+    <div class="contact-info">
+      <p class="eyebrow">Get In Touch</p>
+      <h2>Open a file with us.</h2>
+      <p class="contact-lede">
+        Call, WhatsApp or send a message — most queries get a same-day reply during office hours.
+      </p>
+
+      <ul class="info-list">
+        <li>
+          <span class="info-label">Office</span>
+          <span class="info-value">B-4, Dharam Empire, Kamrej Char Rasta,<br>Surat – 394185, Gujarat, India</span>
+        </li>
+        <li>
+          <span class="info-label">Phone</span>
+          <span class="info-value"><a href="tel:+919998230242">+91 99982 30242</a></span>
+        </li>
+        <li>
+          <span class="info-label">Email</span>
+          <span class="info-value"><a href="mailto:darshangalani@yahoo.com">darshangalani@yahoo.com</a></span>
+        </li>
+        <li>
+          <span class="info-label">Hours</span>
+          <span class="info-value">Mon – Sat, 10:00 AM – 7:00 PM</span>
+        </li>
+      </ul>
+
+      <a href="https://wa.me/919998230242" target="_blank" rel="noopener" class="btn btn-outline whatsapp-btn">
+        Message on WhatsApp
+      </a>
+
+      <div class="map-frame">
+        <iframe
+          src="https://maps.google.com/maps?q=B-4,%20Dharam%20Empire,%20Kamrej%20Char%20Rasta,%20Surat%20-%20394185&output=embed"
+          width="100%" height="220" style="border:0;" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade" title="Office location map"></iframe>
+      </div>
+    </div>
+
+    <div class="contact-form-card">
+      <p class="form-tag">// New Enquiry Voucher</p>
+      <form id="contact-form" novalidate>
+
+        <div class="form-row">
+          <label for="f-name">Full Name<span>*</span></label>
+          <input type="text" id="f-name" name="name" required placeholder="Your full name">
+        </div>
+
+        <div class="form-row two-col">
+          <div>
+            <label for="f-phone">Phone<span>*</span></label>
+            <input type="tel" id="f-phone" name="phone" required placeholder="+91 ">
+          </div>
+          <div>
+            <label for="f-email">Email</label>
+            <input type="email" id="f-email" name="email" placeholder="you@example.com">
+          </div>
+        </div>
+
+        <div class="form-row">
+          <label for="f-service">Service Required<span>*</span></label>
+          <select id="f-service" name="service" required>
+            <option value="" disabled selected>Select a service…</option>
+            <option>Taxation Services (ITR / GST / TDS)</option>
+            <option>Business Registration</option>
+            <option>Licenses &amp; Certifications</option>
+            <option>FSSAI Food License</option>
+            <option>Accounting &amp; Compliance</option>
+            <option>Finance &amp; Loan Assistance</option>
+            <option>Reports &amp; Documentation</option>
+            <option>Advisory &amp; Planning</option>
+            <option>Not sure / Other</option>
+          </select>
+        </div>
+
+        <div class="form-row">
+          <label for="f-message">Message</label>
+          <textarea id="f-message" name="message" rows="4" placeholder="Briefly describe what you need…"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary form-submit">Submit Enquiry</button>
+        <p class="form-note">Submitting opens your email app with the details pre-filled, addressed to our office — nothing is sent without your confirmation.</p>
+
+        <div class="form-success" id="form-success" role="status">
+          <strong>Drafted.</strong> Your email app should now be open with this enquiry ready to send to <em>darshangalani@yahoo.com</em>. If it didn't open, please email or call us directly.
+        </div>
+      </form>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <img src="assets/logo.png" alt="CA India" class="footer-mark">
+      <div>
+        <strong>Darshan Galani &amp; Co.</strong>
+        <p>Chartered Accountants, Surat — practising since 2011.</p>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h5>Quick Links</h5>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <div class="footer-col">
+      <h5>Core Services</h5>
+      <a href="#services">Income Tax &amp; GST</a>
+      <a href="#services">Business Registration</a>
+      <a href="#services">FSSAI Licensing</a>
+      <a href="#services">Loans &amp; Finance</a>
+    </div>
+
+    <div class="footer-col">
+      <h5>Reach Us</h5>
+      <a href="tel:+919998230242">+91 99982 30242</a>
+      <a href="mailto:darshangalani@yahoo.com">darshangalani@yahoo.com</a>
+      <span class="footer-address">B-4, Dharam Empire, Kamrej Char Rasta, Surat – 394185</span>
+    </div>
+  </div>
+
+  <div class="container footer-bottom">
+    <p>© <span id="year"></span> Darshan Galani &amp; Co. All rights reserved.</p>
+    <p class="disclaimer">This website is for general information only and does not constitute professional advice or solicitation of work, in accordance with the guidelines of the Institute of Chartered Accountants of India (ICAI).</p>
+  </div>
+</footer>
+
+<a href="https://wa.me/919998230242" target="_blank" rel="noopener" class="float-whatsapp" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 32 32" width="26" height="26" fill="currentColor"><path d="M16.04 2.67C8.6 2.67 2.6 8.66 2.6 16.1c0 2.62.73 5.07 2 7.16L2 29.33l6.27-2.55a13.4 13.4 0 0 0 7.77 2.47c7.44 0 13.44-6 13.44-13.43S23.48 2.67 16.04 2.67Zm0 24.4a11 11 0 0 1-5.95-1.74l-.43-.27-4 1.62 1.34-3.9-.28-.43a10.9 10.9 0 0 1-1.7-5.85c0-6.07 4.94-11 11.02-11s11.02 4.93 11.02 11-4.94 11-11.02 11Zm6.06-8.25c-.33-.17-1.96-.97-2.27-1.08-.3-.11-.52-.17-.74.17-.22.33-.85 1.08-1.04 1.3-.19.22-.38.25-.7.08-.33-.16-1.37-.5-2.6-1.6-.96-.86-1.6-1.92-1.79-2.25-.19-.33-.02-.5.15-.67.15-.16.33-.4.5-.6.16-.2.21-.33.33-.55.11-.22.05-.42-.05-.6-.1-.16-.74-1.78-1.02-2.44-.27-.65-.55-.56-.74-.57h-.63c-.22 0-.56.08-.85.4-.3.33-1.13 1.1-1.13 2.68 0 1.58 1.15 3.1 1.3 3.32.16.22 2.2 3.36 5.34 4.58 3.13 1.22 3.13.81 3.7.76.55-.05 1.79-.73 2.04-1.43.25-.7.25-1.3.18-1.43-.07-.13-.27-.21-.6-.38Z"/></svg>
+</a>
+
+<script>
+(function(){
+  // Footer year
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Header scroll state
+  var header = document.getElementById('site-header');
+  function onScroll(){
+    if(window.scrollY > 12){ header.classList.add('scrolled'); }
+    else{ header.classList.remove('scrolled'); }
+  }
+  window.addEventListener('scroll', onScroll, { passive:true });
+  onScroll();
+
+  // Mobile nav toggle
+  var toggle = document.getElementById('menu-toggle');
+  var nav = document.getElementById('primary-nav');
+  toggle.addEventListener('click', function(){
+    var isOpen = nav.classList.toggle('open');
+    toggle.classList.toggle('open', isOpen);
+    toggle.setAttribute('aria-expanded', isOpen);
+  });
+  nav.querySelectorAll('.nav-link').forEach(function(link){
+    link.addEventListener('click', function(){
+      nav.classList.remove('open');
+      toggle.classList.remove('open');
+      toggle.setAttribute('aria-expanded', 'false');
+    });
+  });
+
+  // Active nav link on scroll (simple section-observer)
+  var sections = ['home','about','services','contact'].map(function(id){ return document.getElementById(id); });
+  var navLinks = Array.from(nav.querySelectorAll('.nav-link'));
+  var observer = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(entry.isIntersecting){
+        var id = entry.target.getAttribute('id');
+        navLinks.forEach(function(link){
+          link.classList.toggle('active', link.getAttribute('href') === '#' + id);
+        });
+      }
+    });
+  }, { rootMargin:'-45% 0px -50% 0px' });
+  sections.forEach(function(sec){ if(sec) observer.observe(sec); });
+
+  // Accordion — only one ledger entry open at a time
+  var entries = document.querySelectorAll('.ledger-entry');
+  entries.forEach(function(entry){
+    entry.addEventListener('toggle', function(){
+      if(entry.open){
+        entries.forEach(function(other){
+          if(other !== entry) other.removeAttribute('open');
+        });
+      }
+    });
+  });
+
+  // Contact form — build a mailto draft (static site, no backend)
+  var form = document.getElementById('contact-form');
+  var success = document.getElementById('form-success');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    if(!form.checkValidity()){ form.reportValidity(); return; }
+
+    var name = form.name.value.trim();
+    var phone = form.phone.value.trim();
+    var email = form.email.value.trim();
+    var service = form.service.value;
+    var message = form.message.value.trim();
+
+    var subject = 'New Enquiry: ' + service + ' — ' + name;
+    var body =
+      'Name: ' + name + '\n' +
+      'Phone: ' + phone + '\n' +
+      (email ? 'Email: ' + email + '\n' : '') +
+      'Service Required: ' + service + '\n\n' +
+      'Message:\n' + (message || '(none provided)');
+
+    var mailto = 'mailto:darshangalani@yahoo.com'
+      + '?subject=' + encodeURIComponent(subject)
+      + '&body=' + encodeURIComponent(body);
+
+    window.location.href = mailto;
+    success.classList.add('show');
+  });
+})();
+</script>
+
+</body>
+</html>
